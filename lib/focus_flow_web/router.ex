@@ -22,7 +22,9 @@ defmodule FocusFlowWeb.Router do
     pipe_through :browser
 
     get "/", PageController, :home
-    
+
+
+
     ash_authentication_live_session :authenticated_tasks, otp_app: :focus_flow do
       live "/tasks", TasksLive
     end
@@ -31,6 +33,8 @@ defmodule FocusFlowWeb.Router do
 
     auth_routes AuthController, FocusFlow.Accounts.User, path: "/auth"
     
+    live "/sign-in", SignInLive
+
     sign_in_route register_path: "/register", 
                   auth_routes_prefix: "/auth"
   end

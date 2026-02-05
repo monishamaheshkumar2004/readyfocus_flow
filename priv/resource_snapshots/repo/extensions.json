@@ -3,6 +3,7 @@
   "installed": [
     "uuid-ossp",
     "ash-functions",
-    "citext"
+    "citext",
+    "postgis"
   ]
 }

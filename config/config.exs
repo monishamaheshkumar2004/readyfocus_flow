@@ -7,6 +7,8 @@
 # General application configuration
 import Config
 
+config :focus_flow, FocusFlow.Repo, types: FocusFlow.PostgrexTypes
+
 config :focus_flow,
   ecto_repos: [FocusFlow.Repo],
   generators: [timestamp_type: :utc_datetime]

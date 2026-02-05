@@ -4,13 +4,14 @@ defmodule FocusFlowWeb.AuthController do
 
   def success(conn, _activity, user, _token) do
     IO.inspect(user, label: "AUTH_SUCCESS_USER")
+    conn = store_in_session(conn, user)
+    IO.inspect(get_session(conn), label: "SESSION_AFTER_STORE")
     conn
-    |> put_flash(:info, "Welcome back!")
-    |> store_in_session(user)
     |> redirect(to: "/tasks")
   end
 
   def failure(conn, _activity, reason) do
+    IO.inspect(conn.params, label: "AUTH_PARAMS")
     IO.inspect(reason, label: "AUTH_FAILURE_REASON")
     conn
     |> put_flash(:error, "Authentication failed.")

@@ -21,7 +21,7 @@ defmodule FocusFlow.MixProject do
   def application do
     [
       mod: {FocusFlow.Application, []},
-      extra_applications: [:logger, :runtime_tools]
+      extra_applications: [:logger, :runtime_tools, :geo_postgis]
     ]
   end
 
@@ -70,7 +70,9 @@ defmodule FocusFlow.MixProject do
       {:ash_postgres, "~> 2.0"},
       {:ash_authentication, "~> 4.13"},
       {:ash_authentication_phoenix, "~> 2.1"},
-      {:picosat_elixir, "~> 0.2"}
+      {:picosat_elixir, "~> 0.2"},
+      {:geo, "~> 3.6"},
+      {:geo_postgis, "~> 3.5"}
     ]
   end
 

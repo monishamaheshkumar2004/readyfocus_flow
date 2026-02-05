@@ -1,0 +1,232 @@
+nohup: ignoring input
+[error] `inotify-tools` is needed to run `file_system` for your system, check https://github.com/rvoicilas/inotify-tools/wiki for more information about how to install it. If it's already installed but not be found, appoint executable file with `config.exs` or `FILESYSTEM_FSINOTIFY_EXECUTABLE_FILE` env.
+[warning] Not able to start file_system worker, reason: {:error, :fs_inotify_bootstrap_error}
+[warning] Could not start Phoenix live-reload because we cannot listen to the file system.
+You don't need to worry! This is an optional feature used during development to
+refresh your browser when you save files and it does not affect production.
+
+[info] Running FocusFlowWeb.Endpoint with Bandit 1.10.2 at 127.0.0.1:4000 (http)
+[info] Access FocusFlowWeb.Endpoint at http://localhost:4000
+[watch] build finished, watching for changes...
+≈ tailwindcss v4.1.12
+
+/*! 🌼 daisyUI 5.0.35 */
+sh: 1: watchman: not found
+Done in 649ms
+[info] CONNECTED TO Phoenix.LiveView.Socket in 377µs
+  Transport: :websocket
+  Serializer: Phoenix.Socket.V2.JSONSerializer
+  Parameters: %{"_csrf_token" => "FxkMKSo7ZCNmNB0DKw4rIj0BBT07YDgecSnyflSWRutOifMcQKpHt9yP", "_live_referer" => "undefined", "_mount_attempts" => "0", "_mounts" => "0", "_track_static" => %{"0" => "http://localhost:4000/assets/css/app.css", "1" => "http://localhost:4000/assets/js/app.js"}, "vsn" => "2.0.0"}
+[debug] MOUNT FocusFlowWeb.TasksLive
+  Parameters: %{}
+  Session: %{"_csrf_token" => "tJbPLW7t4AiLBhfAlJuuOYAN", "context" => nil, "tenant" => nil, "user" => "user?id=8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"}
+[info] CONNECTED TO Phoenix.LiveView.Socket in 47µs
+  Transport: :websocket
+  Serializer: Phoenix.Socket.V2.JSONSerializer
+  Parameters: %{"_csrf_token" => "PicQaCIjbicMLlsgOzEfC10vOAQgDnEDJmr8ntYS8o2lyYyJ1eMqoW0M", "_live_referer" => "undefined", "_mount_attempts" => "0", "_mounts" => "0", "_track_static" => %{"0" => "http://localhost:4000/assets/css/app.css", "1" => "http://localhost:4000/assets/js/app.js"}, "vsn" => "2.0.0"}
+[debug] MOUNT FocusFlowWeb.TasksLive
+  Parameters: %{}
+  Session: %{"_csrf_token" => "tJbPLW7t4AiLBhfAlJuuOYAN", "context" => nil, "tenant" => nil, "user" => "user?id=8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"}
+[debug] QUERY OK source="users" db=17.2ms decode=9.8ms queue=33.2ms idle=294.3ms
+SELECT u0."id", u0."email", u0."hashed_password" FROM "users" AS u0 WHERE (u0."id"::uuid = $1::uuid) ["8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"]
+[90m↳ anonymous fn/3 in AshPostgres.DataLayer.run_query/2, at: lib/data_layer.ex:842[0m
+[debug] QUERY OK source="users" db=17.2ms decode=9.7ms queue=33.2ms idle=294.4ms
+SELECT u0."id", u0."email", u0."hashed_password" FROM "users" AS u0 WHERE (u0."id"::uuid = $1::uuid) ["8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"]
+[90m↳ anonymous fn/3 in AshPostgres.DataLayer.run_query/2, at: lib/data_layer.ex:842[0m
+TASKS_LIVE_SESSION: %{
+  "_csrf_token" => "tJbPLW7t4AiLBhfAlJuuOYAN",
+  "context" => nil,
+  "tenant" => nil,
+  "user" => "user?id=8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"
+}
+TASKS_LIVE_SESSION: %{
+  "_csrf_token" => "tJbPLW7t4AiLBhfAlJuuOYAN",
+  "context" => nil,
+  "tenant" => nil,
+  "user" => "user?id=8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"
+}
+TASKS_LIVE_ASSIGNS: %{
+  otp_app: :focus_flow,
+  __changed__: %{
+    otp_app: true,
+    current_user: true,
+    new_title: true,
+    new_priority: true,
+    new_lat: true,
+    new_lng: true,
+    tasks: true,
+    editing_task_id: true,
+    edit_title: true,
+    edit_priority: true
+  },
+  flash: %{},
+  current_user: %FocusFlow.Accounts.User{
+    id: "8d91ebdc-bddd-4124-9dae-c23aa3e30bc5",
+    email: #Ash.CiString<"rubs@gmail.com">,
+    __meta__: #Ecto.Schema.Metadata<:loaded, "users">
+  },
+  live_action: nil,
+  new_title: "",
+  new_priority: "2",
+  new_lat: "",
+  new_lng: "",
+  tasks: [],
+  editing_task_id: nil,
+  edit_title: "",
+  edit_priority: "2"
+}
+TASKS_LIVE_ASSIGNS: %{
+  otp_app: :focus_flow,
+  __changed__: %{
+    otp_app: true,
+    current_user: true,
+    new_title: true,
+    new_priority: true,
+    new_lat: true,
+    new_lng: true,
+    tasks: true,
+    editing_task_id: true,
+    edit_title: true,
+    edit_priority: true
+  },
+  flash: %{},
+  current_user: %FocusFlow.Accounts.User{
+    id: "8d91ebdc-bddd-4124-9dae-c23aa3e30bc5",
+    email: #Ash.CiString<"rubs@gmail.com">,
+    __meta__: #Ecto.Schema.Metadata<:loaded, "users">
+  },
+  live_action: nil,
+  new_title: "",
+  new_priority: "2",
+  new_lat: "",
+  new_lng: "",
+  tasks: [],
+  editing_task_id: nil,
+  edit_title: "",
+  edit_priority: "2"
+}
+[debug] QUERY OK source="tasks" db=130.8ms queue=206.7ms idle=861.7ms
+SELECT t0."id", t0."priority", t0."title", t0."location", t0."user_id", t0."completed" FROM "tasks" AS t0 INNER JOIN "public"."users" AS u1 ON t0."user_id" = u1."id" WHERE (u1."id"::uuid = $1::uuid) ORDER BY t0."priority", t0."title" ["8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"]
+[90m↳ anonymous fn/3 in AshPostgres.DataLayer.run_query/2, at: lib/data_layer.ex:842[0m
+[debug] QUERY OK source="tasks" db=140.4ms queue=198.9ms idle=861.5ms
+SELECT t0."id", t0."priority", t0."title", t0."location", t0."user_id", t0."completed" FROM "tasks" AS t0 INNER JOIN "public"."users" AS u1 ON t0."user_id" = u1."id" WHERE (u1."id"::uuid = $1::uuid) ORDER BY t0."priority", t0."title" ["8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"]
+[90m↳ anonymous fn/3 in AshPostgres.DataLayer.run_query/2, at: lib/data_layer.ex:842[0m
+FETCHED_TASKS_COUNT: 4
+FETCHED_TASKS_COUNT: 4
+[debug] Replied in 3321ms
+[debug] Replied in 1389ms
+[debug] HANDLE PARAMS in FocusFlowWeb.TasksLive
+  Parameters: %{}
+[debug] Replied in 248µs
+[debug] HANDLE PARAMS in FocusFlowWeb.TasksLive
+  Parameters: %{}
+[debug] Replied in 339µs
+[info] CONNECTED TO Phoenix.LiveView.Socket in 57µs
+  Transport: :longpoll
+  Serializer: Phoenix.Socket.V2.JSONSerializer
+  Parameters: %{"_csrf_token" => "FxkMKSo7ZCNmNB0DKw4rIj0BBT07YDgecSnyflSWRutOifMcQKpHt9yP", "_live_referer" => "undefined", "_mount_attempts" => "0", "_mounts" => "1", "_track_static" => %{"0" => "http://localhost:4000/assets/css/app.css", "1" => "http://localhost:4000/assets/js/app.js"}, "vsn" => "2.0.0"}
+[debug] HANDLE EVENT "validate" in FocusFlowWeb.TasksLive
+  Parameters: %{"_target" => ["title"], "_unused_lat" => "", "_unused_lng" => "", "_unused_priority" => "", "_unused_title" => "", "lat" => "", "lng" => "", "priority" => "2", "title" => ""}
+[debug] Replied in 1ms
+[info] GET /tasks
+[debug] Processing with FocusFlowWeb.TasksLive.__live__/0
+  Parameters: %{}
+  Pipelines: [:browser]
+[debug] QUERY OK source="users" db=24.0ms queue=0.1ms idle=245.6ms
+SELECT u0."id", u0."email", u0."hashed_password" FROM "users" AS u0 WHERE (u0."id"::uuid = $1::uuid) ["8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"]
+[90m↳ anonymous fn/3 in AshPostgres.DataLayer.run_query/2, at: lib/data_layer.ex:842[0m
+TASKS_LIVE_SESSION: %{
+  "_csrf_token" => "tJbPLW7t4AiLBhfAlJuuOYAN",
+  "context" => nil,
+  "tenant" => nil,
+  "user" => "user?id=8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"
+}
+TASKS_LIVE_ASSIGNS: %{
+  otp_app: :focus_flow,
+  __changed__: %{
+    otp_app: true,
+    current_user: true,
+    new_title: true,
+    new_priority: true,
+    new_lat: true,
+    new_lng: true,
+    tasks: true,
+    editing_task_id: true,
+    edit_title: true,
+    edit_priority: true
+  },
+  flash: %{},
+  current_user: %FocusFlow.Accounts.User{
+    id: "8d91ebdc-bddd-4124-9dae-c23aa3e30bc5",
+    email: #Ash.CiString<"rubs@gmail.com">,
+    __meta__: #Ecto.Schema.Metadata<:loaded, "users">
+  },
+  live_action: nil,
+  new_title: "",
+  new_priority: "2",
+  new_lat: "",
+  new_lng: "",
+  tasks: [],
+  editing_task_id: nil,
+  edit_title: "",
+  edit_priority: "2"
+}
+[debug] QUERY OK source="tasks" db=42.6ms queue=0.1ms idle=304.0ms
+SELECT t0."id", t0."priority", t0."title", t0."location", t0."user_id", t0."completed" FROM "tasks" AS t0 INNER JOIN "public"."users" AS u1 ON t0."user_id" = u1."id" WHERE (u1."id"::uuid = $1::uuid) ORDER BY t0."priority", t0."title" ["8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"]
+[90m↳ anonymous fn/3 in AshPostgres.DataLayer.run_query/2, at: lib/data_layer.ex:842[0m
+FETCHED_TASKS_COUNT: 4
+[info] Sent 200 in 284ms
+[info] CONNECTED TO Phoenix.LiveView.Socket in 43µs
+  Transport: :websocket
+  Serializer: Phoenix.Socket.V2.JSONSerializer
+  Parameters: %{"_csrf_token" => "MzgqJQoGaD9_bDo2DSEeLjgrMCYObwUNGrHuFQ_KK-SzOIxoTaESA6DC", "_live_referer" => "undefined", "_mount_attempts" => "0", "_mounts" => "0", "_track_static" => %{"0" => "http://localhost:4000/assets/css/app.css", "1" => "http://localhost:4000/assets/js/app.js"}, "vsn" => "2.0.0"}
+[debug] MOUNT FocusFlowWeb.TasksLive
+  Parameters: %{}
+  Session: %{"_csrf_token" => "tJbPLW7t4AiLBhfAlJuuOYAN", "context" => nil, "tenant" => nil, "user" => "user?id=8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"}
+[debug] QUERY OK source="users" db=8.2ms idle=1757.4ms
+SELECT u0."id", u0."email", u0."hashed_password" FROM "users" AS u0 WHERE (u0."id"::uuid = $1::uuid) ["8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"]
+[90m↳ anonymous fn/3 in AshPostgres.DataLayer.run_query/2, at: lib/data_layer.ex:842[0m
+TASKS_LIVE_SESSION: %{
+  "_csrf_token" => "tJbPLW7t4AiLBhfAlJuuOYAN",
+  "context" => nil,
+  "tenant" => nil,
+  "user" => "user?id=8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"
+}
+TASKS_LIVE_ASSIGNS: %{
+  otp_app: :focus_flow,
+  __changed__: %{
+    otp_app: true,
+    current_user: true,
+    new_title: true,
+    new_priority: true,
+    new_lat: true,
+    new_lng: true,
+    tasks: true,
+    editing_task_id: true,
+    edit_title: true,
+    edit_priority: true
+  },
+  flash: %{},
+  current_user: %FocusFlow.Accounts.User{
+    id: "8d91ebdc-bddd-4124-9dae-c23aa3e30bc5",
+    email: #Ash.CiString<"rubs@gmail.com">,
+    __meta__: #Ecto.Schema.Metadata<:loaded, "users">
+  },
+  live_action: nil,
+  new_title: "",
+  new_priority: "2",
+  new_lat: "",
+  new_lng: "",
+  tasks: [],
+  editing_task_id: nil,
+  edit_title: "",
+  edit_priority: "2"
+}
+[debug] QUERY OK source="tasks" db=47.7ms queue=0.1ms idle=1775.1ms
+SELECT t0."id", t0."priority", t0."title", t0."location", t0."user_id", t0."completed" FROM "tasks" AS t0 INNER JOIN "public"."users" AS u1 ON t0."user_id" = u1."id" WHERE (u1."id"::uuid = $1::uuid) ORDER BY t0."priority", t0."title" ["8d91ebdc-bddd-4124-9dae-c23aa3e30bc5"]
+[90m↳ anonymous fn/3 in AshPostgres.DataLayer.run_query/2, at: lib/data_layer.ex:842[0m
+FETCHED_TASKS_COUNT: 4
+[debug] Replied in 91ms
+[debug] HANDLE PARAMS in FocusFlowWeb.TasksLive
+  Parameters: %{}
+[debug] Replied in 94µs

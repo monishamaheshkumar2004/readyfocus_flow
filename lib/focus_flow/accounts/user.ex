@@ -28,7 +28,7 @@ defmodule FocusFlow.Accounts.User do
     tokens do
       enabled? true
       token_resource FocusFlow.Accounts.Token
-      require_token_presence_for_authentication? true
+      require_token_presence_for_authentication? false
       signing_secret fn _, _ ->
         {:ok, Application.fetch_env!(:focus_flow, :token_signing_secret)}
       end
@@ -50,11 +50,10 @@ defmodule FocusFlow.Accounts.User do
       authorize_if always()
     end
 
-    # Crucial: Allow reading the user record if no actor is set yet.
-    # This is required for the session loading plug to function.
     policy action_type(:read) do
+      authorize_if AshAuthentication.Checks.AshAuthenticationInteraction
+      authorize_if actor_attribute_equals(:id, nil)
       authorize_if relates_to_actor_via(:id)
-      authorize_if actor_attribute_equals(:id, nil) # Allow initial load
     end
 
     policy always() do
@@ -70,7 +69,6 @@ defmodule FocusFlow.Accounts.User do
       argument :email, :ci_string, allow_nil?: false, public?: true
       argument :password, :string, allow_nil?: false, public?: true, sensitive?: true
       prepare {AshAuthentication.Strategy.Password.SignInPreparation, strategy_name: :password}
-      filter expr(email == ^arg(:email))
     end
 
     create :register do

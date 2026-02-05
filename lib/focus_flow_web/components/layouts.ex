@@ -46,9 +46,9 @@ defmodule FocusFlowWeb.Layouts do
           <li>
             <a href={~p"/tasks"} class="btn btn-ghost text-base-content">Tasks</a>
           </li>
-          <%= if @current_user do %>
+          <%= if @current_scope do %>
             <li class="hidden sm:block">
-              <span class="text-sm text-base-content/60"><%= @current_user.email %></span>
+              <span class="text-sm text-base-content/60"><%= @current_scope.email %></span>
             </li>
             <li>
               <a href={~p"/sign-out"} class="btn btn-ghost text-error">Sign Out</a>

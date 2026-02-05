@@ -15,5 +15,9 @@ defmodule FocusFlow.Accounts.Token do
     policy AshAuthentication.Checks.AshAuthenticationInteraction do
       authorize_if always()
     end
+
+    policy always() do
+      authorize_if always()
+    end
   end
 end

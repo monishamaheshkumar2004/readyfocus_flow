@@ -1,9 +1,10 @@
 defmodule FocusFlow.Repo do
   use AshPostgres.Repo,
-    otp_app: :focus_flow
+    otp_app: :focus_flow,
+    types: FocusFlow.PostgrexTypes
 
   def installed_extensions do
-    ["uuid-ossp", "ash-functions", "citext"]
+    ["uuid-ossp", "ash-functions", "citext", "postgis"]
   end
 
   def min_pg_version do

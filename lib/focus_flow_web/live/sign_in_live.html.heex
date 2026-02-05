@@ -1,0 +1,16 @@
+<Layouts.app flash={@flash} current_scope={@current_scope}>
+  <div class="flex flex-col items-center justify-center min-h-screen bg-gray-50">
+    <div class="w-full max-w-md p-8 space-y-6 bg-white rounded-lg shadow-lg">
+      <h2 class="text-2xl font-bold text-center text-gray-900">Sign In</h2>
+      <.form for={@form} id="sign-in-form" action="/auth/user/password/sign_in" method="post" phx-change="validate" phx-submit="submit" phx-trigger-action={@trigger_submit}>
+        <.input field={@form[:email]} type="email" label="Email" required class="w-full" />
+        <.input field={@form[:password]} type="password" label="Password" required class="w-full" />
+        <button type="submit" id="sign-in-btn" class="w-full py-2 mt-4 font-semibold text-white bg-primary rounded-lg hover:bg-primary-dark transition duration-150" disabled={@loading}>
+          <span :if={@loading}>Signing in...</span>
+          <span :if={!@loading}>Sign In</span>
+        </button>
+        <div :if={@error} class="mt-2 text-sm text-red-600">{@error}</div>
+      </.form>
+    </div>
+  </div>
+</Layouts.app>
